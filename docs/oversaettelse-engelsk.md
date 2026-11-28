@@ -45,7 +45,7 @@ Tre valg, du skal kende, før du udgiver:
 **`cns_hero.lede`**
 
 ```html
-<p>A Danish app for the hours no one talks about. See who else is awake right now, follow your baby's sleep, and find answers at four in the morning — without waking anyone.</p>
+<p>A Danish app for the hours no one talks about. See who else is awake right now, follow your baby's sleep, and find answers at four in the morning without waking anyone.</p>
 ```
 
 ## Ensomheden
@@ -57,7 +57,7 @@ Tre valg, du skal kende, før du udgiver:
 **`cns_ensomhed.body`**
 
 ```html
-<p>It creeps in at night, when the baby is awake again and the rest of the world has gone quiet. The dread of the night starts building in the afternoon. Dad sleeps on the sofa, mum sleeps sitting up, and no one quite understands what you are carrying.</p><p>Club No Sleep was made for those hours. Not to fix anything — but so you do not have to sit in them alone.</p>
+<p>It creeps in at night, when the baby is awake again and the rest of the world has gone quiet. The dread of the night starts building in the afternoon. Dad sleeps on the sofa, mum sleeps sitting up, and no one quite understands what you are carrying.</p><p>Club No Sleep was made for those hours. Not to fix anything, but so you do not have to sit in them alone.</p>
 ```
 
 ## Kortet
@@ -70,7 +70,7 @@ Tre valg, du skal kende, før du udgiver:
 **`cns_kort.body`**
 
 ```html
-<p>When you start a sleep log, your light comes on on the map. Other mothers who are awake can see it, and you can see theirs. No names, no addresses — just light.</p><p>If you want to write to one of them, you can. If you just want to know they are there, that is enough too. Most nights it is.</p>
+<p>When you start a sleep log, your light comes on on the map. Other mothers who are awake can see it, and you can see theirs. No names, no addresses, just light.</p><p>If you want to write to one of them, you can. If you just want to know they are there, that is enough too. Most nights it is.</p>
 ```
 
 ## Det appen kan
@@ -129,7 +129,7 @@ Awake | 21:55 – 22:40
 **`cns_brev.body`**
 
 ```html
-<p>We have been there. Where the nights are hard, the days are long, and no one quite understands what you are carrying.</p><p>Club No Sleep was made for you, if you are missing somewhere to feel seen and to find others who are awake alongside you. Come and join us — for your own sake, and for every mother who feels alone right now.</p><p>Together we can make motherhood a little less lonely.</p>
+<p>We have been there. Where the nights are hard, the days are long, and no one quite understands what you are carrying.</p><p>Club No Sleep was made for you, if you are missing somewhere to feel seen and to find others who are awake alongside you. Come and join us, for your own sake and for every mother who feels alone right now.</p><p>Together we can make motherhood a little less lonely.</p>
 ```
 
 ## Medlemskab
@@ -143,7 +143,7 @@ Awake | 21:55 – 22:40
 | `cns_medlemskab.cta_label_ios` | Hent i App Store | Download on the App Store |
 | `cns_medlemskab.cta_label_android` | Hent på Google Play | Get it on Google Play |
 | `benefit_1.text` | Live søvnlog med historik og overblik | Live sleep log, with history and an overview |
-| `benefit_2.text` | Et lys i mørket — se hvem der er vågne | A light in the dark — see who is awake |
+| `benefit_2.text` | Et lys i mørket, der viser, hvem der er vågne | A light in the dark that shows who is awake |
 | `benefit_3.text` | Tigerspring, milepæle og fælles kalender | Developmental leaps, milestones and a shared calendar |
 | `benefit_4.text` | Over hundrede danske vidensartikler | More than a hundred articles in Danish |
 | `benefit_5.text` | Din partner med, uden ekstra betaling | Your partner included, at no extra cost |
@@ -151,14 +151,14 @@ Awake | 21:55 – 22:40
 **`cns_medlemskab.fine`** — Apples regel 3.1.2 kræver, at vilkårene står tydeligt, også på engelsk:
 
 ```
-The subscription renews automatically until you cancel. You can cancel at any time in the App Store or Google Play — including during the free trial.
+The subscription renews automatically until you cancel. You can cancel at any time in the App Store or Google Play, including during the free trial.
 ```
 
 ## Bunden
 
 | Felt | Dansk | Engelsk |
 |---|---|---|
-| `cns_footer.intro` | Din trygge havn som ny forælder… | Your safe harbour as a new parent — sleep, community and knowledge in one place. Made in Denmark by LALATOTO of Denmark ApS. |
+| `cns_footer.intro` | Din trygge havn som ny forælder… | Your safe harbour as a new parent, with sleep, community and knowledge in one place. Made in Denmark by LALATOTO of Denmark ApS. |
 | `cns_footer.bottom_left` | © 2026 Club No Sleep · Alle rettigheder forbeholdes | © 2026 Club No Sleep · All rights reserved |
 | `cns_footer.bottom_right` | Skabt med omhu i Danmark | Made with care in Denmark |
 | `link_handel.label` | Handelsbetingelser | Terms of Service |
