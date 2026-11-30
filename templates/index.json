@@ -43,7 +43,7 @@
         "mark": "Club No Sleep",
         "heading": "Til dig, der er vågen,",
         "heading_em": "når resten af verden sover.",
-        "lede": "<p>En dansk app til de timer, ingen taler om. Se hvem der er vågne lige nu, følg barnets søvn, og få svar klokken fire om natten — uden at vække nogen.</p>",
+        "lede": "<p>En dansk app til de timer, ingen taler om. Se, hvem der er vågne lige nu, følg barnets søvn, og få svar klokken fire om natten uden at vække nogen.</p>",
         "trialnote": "Prøv gratis i 7 dage · Derefter 29 kr. pr. måned · Opsig når som helst",
         "show_lights": true,
         "light_count": 46,
@@ -60,7 +60,7 @@
         "cns_anchor": "",
         "hour": "02.14",
         "quietline": "Der findes en helt særlig form for ensomhed i moderskabet.",
-        "body": "<p>Den kommer snigende om natten, når baby igen er vågen og resten af verden er stille. Frygten for natten starter allerede i løbet af eftermiddagen. Far sover på sofaen, mor sover siddende, og ingen forstår helt, hvad du står i.</p><p>Club No Sleep er skabt til de timer. Ikke for at fikse noget — men for at du ikke skal sidde i dem alene.</p>",
+        "body": "<p>Den kommer snigende om natten, når baby igen er vågen og resten af verden er stille. Frygten for natten starter allerede i løbet af eftermiddagen. Far sover på sofaen, mor sover siddende, og ingen forstår helt, hvad du står i.</p><p>Club No Sleep er skabt til de timer. Ikke for at fikse noget, men for at du ikke skal sidde i dem alene.</p>",
         "show_page_content": false,
         "show_stars": true,
         "star_count": 26,
@@ -76,7 +76,7 @@
         "cns_anchor": "",
         "hour": "03.41",
         "heading": "Et lys i mørket",
-        "body": "<p>Når du starter en søvnlog, tændes dit lys på kortet. Andre vågne mødre ser det, og du ser deres. Ikke navne, ikke adresser — bare lys.</p><p>Vil du skrive til en af dem, kan du det. Vil du bare vide, at de er der, er det også nok. De fleste nætter er det nok.</p>",
+        "body": "<p>Når du starter en søvnlog, tændes dit lys på kortet. Andre vågne mødre ser det, og du ser deres. Ikke navne, ikke adresser, bare lys.</p><p>Vil du skrive til en af dem, kan du det. Vil du bare vide, at de er der, er det også nok. De fleste nætter er det nok.</p>",
         "count": "<strong>7</strong> vågne i Danmark",
         "image": "shopify://shop_images/etlys-186-v2.png"
       }
@@ -95,7 +95,7 @@
           "type": "feature",
           "settings": {
             "title": "Knapper på låseskærmen",
-            "text": "Registrér at barnet er vågnet uden at låse telefonen op."
+            "text": "Registrér, at barnet er vågnet, uden at låse telefonen op."
           }
         },
         "feat_3": {
@@ -109,7 +109,7 @@
           "type": "feature",
           "settings": {
             "title": "Tigerspring",
-            "text": "Besked når barnet går ind i et nyt udviklingsspring."
+            "text": "Besked, når barnet går ind i et nyt udviklingsspring."
           }
         },
         "feat_5": {
@@ -214,7 +214,7 @@
         "cns_anchor": "",
         "hour": "06.30",
         "heading": "Kom med i klubben",
-        "body": "<p>Vi har været der. Der hvor nætterne er svære, dagene er lange, og ingen helt forstår, hvad du står i.</p><p>Club No Sleep er skabt til dig, som savner et sted at blive spejlet og finde andre, der er vågne sammen med dig. Kom med — for din egen skyld, og for alle de mødre, der føler sig alene netop nu.</p><p>Sammen kan vi mindske ensomheden i moderskabet.</p>",
+        "body": "<p>Vi har været der. Der, hvor nætterne er svære, dagene er lange, og ingen helt forstår, hvad du står i.</p><p>Club No Sleep er skabt til dig, som savner et sted at blive spejlet og finde andre, der er vågne sammen med dig. Kom med, for din egen skyld og for alle de mødre, der føler sig alene netop nu.</p><p>Sammen kan vi mindske ensomheden i moderskabet.</p>",
         "signature": "Kærligst og kram fra Sara & Nicolaj"
       }
     },
@@ -230,7 +230,7 @@
         "benefit_2": {
           "type": "benefit",
           "settings": {
-            "text": "Et lys i mørket — se hvem der er vågne"
+            "text": "Et lys i mørket, der viser, hvem der er vågne"
           }
         },
         "benefit_3": {
@@ -272,7 +272,7 @@
         "cta_label_ios": "Hent i App Store",
         "cta_label_android": "Hent på Google Play",
         "scroll_to": "cns-top",
-        "fine": "Abonnementet fornyes automatisk, indtil du opsiger. Du kan opsige når som helst i App Store eller Google Play — også i prøveperioden."
+        "fine": "Abonnementet fornyes automatisk, indtil du opsiger. Du kan opsige når som helst i App Store eller Google Play, også i prøveperioden."
       }
     }
   },
